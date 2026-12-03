@@ -4,6 +4,13 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-12-07 16:18+0000\n"
+"Last-Translator: Weblate Admin <arb@hyperq.be>\n"
+"Language-Team: German <https://weblate.hyperq.be/projects/rad/"
+"dataeventsxmlappend/de/>\n"
+"Language: de\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: src-en/data/events.xml.append:6
 msgid "data/events.xml.append$//event[@name=\"ADDON_RAD_INFO\"]/text"
@@ -30,6 +37,7 @@ msgid "data/events.xml.append$//event[@name=\"NEMESIS_RAD\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:62
+#, fuzzy
 msgid "data/events.xml.append$//event[@name=\"NEMESIS_RAD\"]/choice/text"
 msgstr "Jetzt geht das schon wieder los."
 
@@ -38,6 +46,7 @@ msgid "data/events.xml.append$//event[@name=\"RAD_LAB_QUEST_START\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:88
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_LAB_QUEST_START\"]/choice[1]/text"
 msgstr "Warte."
@@ -153,6 +162,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events.xml.append:182
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_LAB_QUEST_START\"]/choice[2]/event/choice/text"
 msgstr "Fortfahren..."
@@ -176,6 +186,7 @@ msgid "data/events.xml.append$//event[@name=\"DESTROYED_RAD_JAILER_1\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:242
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"DESTROYED_RAD_JAILER_1\"]/choice/text"
 msgstr "Fortfahren..."
@@ -185,6 +196,7 @@ msgid "data/events.xml.append$//event[@name=\"DEAD_CREW_RAD_JAILER_1\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:251
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"DEAD_CREW_RAD_JAILER_1\"]/choice/text"
 msgstr "Fortfahren..."
@@ -194,6 +206,7 @@ msgid "data/events.xml.append$//event[@name=\"RAD_JAILER_RETURN_CREW\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:260
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_JAILER_RETURN_CREW\"]/choice/text"
 msgstr "Fortfahren..."
@@ -279,6 +292,7 @@ msgid "data/events.xml.append$//event[@name=\"SURRENDER_RAD_LAB\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:335
+#, fuzzy
 msgid "data/events.xml.append$//event[@name=\"SURRENDER_RAD_LAB\"]/choice[1]/text"
 msgstr "Akzeptiere ihre Kapitulation."
 
@@ -308,6 +322,7 @@ msgid "data/events.xml.append$//event[@name=\"RAD_PIRATE_TRACKING_1\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:389
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_PIRATE_TRACKING_1\"]/choice/text"
 msgstr "Fortfahren..."
@@ -332,11 +347,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events.xml.append:412
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_PIRATE_TRACKING_2\"]/choice[@req=\"RAD_JUMP_TRACER\"]/event/choice[1]/event/text"
 msgstr "Du fährst die Waffen hoch und stellst dich dem Piratenschiff."
 
 #: src-en/data/events.xml.append:415
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_PIRATE_TRACKING_2\"]/choice[@req=\"RAD_JUMP_TRACER\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -366,6 +383,7 @@ msgid "data/events.xml.append$//event[@name=\"RAD_PIRATE_TRACKING_3_D\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:445
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_PIRATE_TRACKING_3_D\"]/choice/text"
 msgstr "Fortfahren..."
@@ -375,6 +393,7 @@ msgid "data/events.xml.append$//event[@name=\"RAD_PIRATE_TRACKING_3_E\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:458
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_PIRATE_TRACKING_3_E\"]/choice/text"
 msgstr "Fortfahren..."
@@ -384,6 +403,7 @@ msgid "data/events.xml.append$//event[@name=\"RAD_PIRATE_TRACKING_4_REAL\"]/text
 msgstr ""
 
 #: src-en/data/events.xml.append:467
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_PIRATE_TRACKING_4_REAL\"]/choice/text"
 msgstr "Fortfahren..."
@@ -394,6 +414,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events.xml.append:473
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_PIRATE_TRACKING_4_REAL\"]/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -404,6 +425,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events.xml.append:484
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_PIRATE_TRACKING_4_REAL_2\"]/choice/text"
 msgstr "Fortfahren..."
@@ -414,6 +436,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events.xml.append:490
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_PIRATE_TRACKING_4_REAL_2\"]/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -423,6 +446,7 @@ msgid "data/events.xml.append$//event[@name=\"RAD_PIRATE_FIGHT_TRIGGER\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:500
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_PIRATE_FIGHT_TRIGGER\"]/choice/text"
 msgstr "Fortfahren..."
@@ -432,6 +456,7 @@ msgid "data/events.xml.append$//event[@name=\"RAD_PIRATE_TRACKING_4_FAKE\"]/text
 msgstr ""
 
 #: src-en/data/events.xml.append:508
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_PIRATE_TRACKING_4_FAKE\"]/choice[@req=\"rad_tracking_fake\""
 " and @lvl=\"0\"]/text"
@@ -444,12 +469,14 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events.xml.append:513
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_PIRATE_TRACKING_4_FAKE\"]/choice[@req=\"rad_tracking_fake\""
 " and @lvl=\"0\"]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events.xml.append:519
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_PIRATE_TRACKING_4_FAKE\"]/choice[@req=\"rad_tracking_fake\""
 " and @lvl=\"1\"]/text"
@@ -460,6 +487,7 @@ msgid "data/events.xml.append$//event[@name=\"RAD_PIRATE_QUEST_FINISH\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:533
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_PIRATE_QUEST_FINISH\"]/choice/text"
 msgstr "Fortfahren..."
@@ -545,6 +573,7 @@ msgid "data/events.xml.append$//event[@name=\"RAD_GHOST_2\"]/choice/event/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:641
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_GHOST_2\"]/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -567,11 +596,13 @@ msgid "data/events.xml.append$//event[@name=\"RAD_GHOST_3\"]/choice[1]/event/tex
 msgstr ""
 
 #: src-en/data/events.xml.append:677
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_GHOST_3\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events.xml.append:683
+#, fuzzy
 msgid "data/events.xml.append$//event[@name=\"RAD_GHOST_3\"]/choice[2]/text"
 msgstr "Gehe wieder."
 
@@ -580,6 +611,7 @@ msgid "data/events.xml.append$//event[@name=\"RAD_GHOST_3\"]/choice[2]/event/tex
 msgstr ""
 
 #: src-en/data/events.xml.append:687
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_GHOST_3\"]/choice[2]/event/choice/text"
 msgstr "Fortfahren..."
@@ -612,6 +644,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events.xml.append:729
+#, fuzzy
 msgid "data/events.xml.append$//event[@name=\"RAD_GHOST_4\"]/choice[2]/text"
 msgstr "Gehe wieder."
 
@@ -620,6 +653,7 @@ msgid "data/events.xml.append$//event[@name=\"RAD_GHOST_4\"]/choice[2]/event/tex
 msgstr ""
 
 #: src-en/data/events.xml.append:733
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_GHOST_4\"]/choice[2]/event/choice/text"
 msgstr "Fortfahren..."
@@ -634,6 +668,7 @@ msgid "data/events.xml.append$//event[@name=\"RAD_GHOST_BEFORE_FIGHT\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:745
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_GHOST_BEFORE_FIGHT\"]/choice/text"
 msgstr "Fortfahren..."
@@ -652,6 +687,7 @@ msgid "data/events.xml.append$//event[@name=\"RAD_GHOST_5\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:785
+#, fuzzy
 msgid "data/events.xml.append$//event[@name=\"RAD_GHOST_5\"]/choice/text"
 msgstr "Rufe sie."
 
@@ -675,6 +711,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events.xml.append:801
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_GHOST_5\"]/choice/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -690,6 +727,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events.xml.append:812
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_GHOST_5\"]/choice/event/choice[2]/event/choice/text"
 msgstr "Fortfahren..."
@@ -703,6 +741,7 @@ msgid "data/events.xml.append$//event[@name=\"DEAD_CREW_RAD_OPERATOR_1\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:856
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"DEAD_CREW_RAD_OPERATOR_1\"]/choice/text"
 msgstr "Fortfahren..."
@@ -764,6 +803,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events.xml.append:927
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_ROGUE_2\"]/choice[1]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -783,6 +823,7 @@ msgid "data/events.xml.append$//event[@name=\"RAD_ROGUE_3\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:956
+#, fuzzy
 msgid "data/events.xml.append$//event[@name=\"RAD_ROGUE_3\"]/choice/text"
 msgstr "Fortfahren..."
 
@@ -791,6 +832,7 @@ msgid "data/events.xml.append$//event[@name=\"RAD_ROGUE_4\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:968
+#, fuzzy
 msgid "data/events.xml.append$//event[@name=\"RAD_ROGUE_4\"]/choice/text"
 msgstr "Fortfahren..."
 
@@ -799,6 +841,7 @@ msgid "data/events.xml.append$//event[@name=\"DESTROYED_RAD_SEC_GUARD\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:984
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"DESTROYED_RAD_SEC_GUARD\"]/choice/text"
 msgstr "Fortfahren..."
@@ -808,6 +851,7 @@ msgid "data/events.xml.append$//event[@name=\"DEAD_CREW_RAD_SEC_GUARD\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:993
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"DEAD_CREW_RAD_SEC_GUARD\"]/choice/text"
 msgstr "Fortfahren..."
@@ -817,6 +861,7 @@ msgid "data/events.xml.append$//event[@name=\"DESTROYED_RAD_FLESH\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:1007
+#, fuzzy
 msgid "data/events.xml.append$//event[@name=\"DESTROYED_RAD_FLESH\"]/choice/text"
 msgstr "Fortfahren..."
 
@@ -825,6 +870,7 @@ msgid "data/events.xml.append$//event[@name=\"DEAD_CREW_RAD_FLESH\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:1016
+#, fuzzy
 msgid "data/events.xml.append$//event[@name=\"DEAD_CREW_RAD_FLESH\"]/choice/text"
 msgstr "Fortfahren..."
 
@@ -858,6 +904,7 @@ msgid "data/events.xml.append$//event[@name=\"RAD_FLESH_2\"]/choice[1]/event/tex
 msgstr ""
 
 #: src-en/data/events.xml.append:1051
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_FLESH_2\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -883,6 +930,7 @@ msgid "data/events.xml.append$//event[@name=\"RAD_FLESH_3\"]/choice[1]/event/tex
 msgstr ""
 
 #: src-en/data/events.xml.append:1074
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_FLESH_3\"]/choice[1]/event/choice/text"
 msgstr "Zurückgehen."
@@ -906,11 +954,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events.xml.append:1092
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_FLESH_3\"]/choice[2]/event/choice[@req=\"rad_flesh_quest\"]/event/choice/text"
 msgstr "Zurückgehen."
 
 #: src-en/data/events.xml.append:1098
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_FLESH_3\"]/choice[2]/event/choice[2]/text"
 msgstr "Zurückgehen."
@@ -934,16 +984,19 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events.xml.append:1114
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_FLESH_3\"]/choice[3]/event/choice[@req=\"rad_flesh_rescue\"]/event/choice/text"
 msgstr "Zurückgehen."
 
 #: src-en/data/events.xml.append:1120
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_FLESH_3\"]/choice[3]/event/choice[2]/text"
 msgstr "Zurückgehen."
 
 #: src-en/data/events.xml.append:1126
+#, fuzzy
 msgid "data/events.xml.append$//event[@name=\"RAD_FLESH_3\"]/choice[4]/text"
 msgstr "Gehe wieder."
 
@@ -964,6 +1017,7 @@ msgid "data/events.xml.append$//event[@name=\"RAD_FLESH_4\"]/choice[1]/event/tex
 msgstr ""
 
 #: src-en/data/events.xml.append:1146
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_FLESH_4\"]/choice[1]/event/choice/text"
 msgstr "Zurückgehen."
@@ -987,11 +1041,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events.xml.append:1164
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_FLESH_4\"]/choice[2]/event/choice[@req=\"rad_flesh_quest\"]/event/choice/text"
 msgstr "Zurückgehen."
 
 #: src-en/data/events.xml.append:1170
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_FLESH_4\"]/choice[2]/event/choice[2]/text"
 msgstr "Zurückgehen."
@@ -1015,16 +1071,19 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events.xml.append:1186
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_FLESH_4\"]/choice[3]/event/choice[@req=\"rad_flesh_rescue\"]/event/choice/text"
 msgstr "Zurückgehen."
 
 #: src-en/data/events.xml.append:1192
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_FLESH_4\"]/choice[3]/event/choice[2]/text"
 msgstr "Zurückgehen."
 
 #: src-en/data/events.xml.append:1198
+#, fuzzy
 msgid "data/events.xml.append$//event[@name=\"RAD_FLESH_4\"]/choice[4]/text"
 msgstr "Gehe wieder."
 
@@ -1045,6 +1104,7 @@ msgid "data/events.xml.append$//event[@name=\"RAD_FLESH_5\"]/choice/event/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:1222
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_FLESH_5\"]/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -1066,16 +1126,19 @@ msgid "data/events.xml.append$//event[@name=\"RAD_MONEY_1\"]/choice/event/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:1254
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_MONEY_1\"]/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events.xml.append:1256
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_MONEY_1\"]/choice/event/choice/event/text"
 msgstr "..."
 
 #: src-en/data/events.xml.append:1259
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_MONEY_1\"]/choice/event/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -1086,6 +1149,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events.xml.append:1264
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_MONEY_1\"]/choice/event/choice/event/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -1113,6 +1177,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events.xml.append:1294
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_MONEY_2\"]/choice[@req=\"rad_money_searched\""
 " and @lvl=\"0\"]/event/choice/text"
@@ -1130,6 +1195,7 @@ msgid "data/events.xml.append$//event[@name=\"RAD_MONEY_3\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:1315
+#, fuzzy
 msgid "data/events.xml.append$//event[@name=\"RAD_MONEY_3\"]/choice/text"
 msgstr "Fortfahren..."
 
@@ -1158,6 +1224,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events.xml.append:1329
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_MONEY_3\"]/choice/event/choice/event/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -1167,6 +1234,7 @@ msgid "data/events.xml.append$//event[@name=\"DESTROYED_RAD_RICHSON\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:1351
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"DESTROYED_RAD_RICHSON\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1176,6 +1244,7 @@ msgid "data/events.xml.append$//event[@name=\"DEAD_CREW_RAD_RICHSON\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:1360
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"DEAD_CREW_RAD_RICHSON\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1207,6 +1276,7 @@ msgid "data/events.xml.append$//event[@name=\"DESTROYED_RAD_COLONY\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:1400
+#, fuzzy
 msgid "data/events.xml.append$//event[@name=\"DESTROYED_RAD_COLONY\"]/choice/text"
 msgstr "Fortfahren..."
 
@@ -1215,6 +1285,7 @@ msgid "data/events.xml.append$//event[@name=\"DEAD_CREW_RAD_COLONY\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:1409
+#, fuzzy
 msgid "data/events.xml.append$//event[@name=\"DEAD_CREW_RAD_COLONY\"]/choice/text"
 msgstr "Fortfahren..."
 
@@ -1241,6 +1312,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events.xml.append:1440
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_POOR_1\"]/choice/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1264,6 +1336,7 @@ msgid "data/events.xml.append$//event[@name=\"RAD_RICH_1\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:1469
+#, fuzzy
 msgid "data/events.xml.append$//event[@name=\"RAD_RICH_1\"]/choice/text"
 msgstr "Fortfahren..."
 
@@ -1308,6 +1381,7 @@ msgid "data/events.xml.append$//event[@name=\"DESTROYED_RAD_ENGIZOL\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:1541
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"DESTROYED_RAD_ENGIZOL\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1317,6 +1391,7 @@ msgid "data/events.xml.append$//event[@name=\"DEAD_CREW_RAD_ENGIZOL\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:1550
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"DEAD_CREW_RAD_ENGIZOL\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1327,6 +1402,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events.xml.append:1561
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_SUPERGUN_2\"]/beaconType/visitedTooltip"
 msgstr "Das ist die Position eines Harmony Links."
@@ -1336,6 +1412,7 @@ msgid "data/events.xml.append$//event[@name=\"RAD_SUPERGUN_2\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:1566
+#, fuzzy
 msgid "data/events.xml.append$//event[@name=\"RAD_SUPERGUN_2\"]/choice/text"
 msgstr "Fortfahren..."
 
@@ -1374,6 +1451,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events.xml.append:1592
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_SUPERGUN_2\"]/choice/event/choice/event/choice/event/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -1404,11 +1482,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events.xml.append:1644
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_SUPERGUN_3\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events.xml.append:1650
+#, fuzzy
 msgid "data/events.xml.append$//event[@name=\"RAD_SUPERGUN_3\"]/choice[2]/text"
 msgstr "Gehe wieder."
 
@@ -1422,6 +1502,7 @@ msgid "data/events.xml.append$//event[@name=\"DESTROYED_RAD_ENGIFINAL\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:1666
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"DESTROYED_RAD_ENGIFINAL\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1431,6 +1512,7 @@ msgid "data/events.xml.append$//event[@name=\"DEAD_CREW_RAD_ENGIFINAL\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:1675
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"DEAD_CREW_RAD_ENGIFINAL\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1474,6 +1556,7 @@ msgid "data/events.xml.append$//event[@name=\"DESTROYED_RAD_UNDERAIDER\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:1737
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"DESTROYED_RAD_UNDERAIDER\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1483,6 +1566,7 @@ msgid "data/events.xml.append$//event[@name=\"DEAD_CREW_RAD_UNDERAIDER\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:1746
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"DEAD_CREW_RAD_UNDERAIDER\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1504,6 +1588,7 @@ msgid "data/events.xml.append$//event[@name=\"RAD_MIRROR_1\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:1786
+#, fuzzy
 msgid "data/events.xml.append$//event[@name=\"RAD_MIRROR_1\"]/choice/text"
 msgstr "Fortfahren..."
 
@@ -1522,6 +1607,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events.xml.append:1796
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_MIRROR_1\"]/choice/event/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -1557,6 +1643,7 @@ msgid "data/events.xml.append$//event[@name=\"DESTROYED_RAD_CRYSTALENEMY\"]/text
 msgstr ""
 
 #: src-en/data/events.xml.append:1883
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"DESTROYED_RAD_CRYSTALENEMY\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1566,6 +1653,7 @@ msgid "data/events.xml.append$//event[@name=\"DEAD_CREW_RAD_CRYSTALENEMY\"]/text
 msgstr ""
 
 #: src-en/data/events.xml.append:1892
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"DEAD_CREW_RAD_CRYSTALENEMY\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1575,6 +1663,7 @@ msgid "data/events.xml.append$//event[@name=\"RAD_MIRROR_4\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:1909
+#, fuzzy
 msgid "data/events.xml.append$//event[@name=\"RAD_MIRROR_4\"]/choice/text"
 msgstr "Fortfahren..."
 
@@ -1587,6 +1676,7 @@ msgid "data/events.xml.append$//event[@name=\"RAD_WARPED_1\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:1933
+#, fuzzy
 msgid "data/events.xml.append$//event[@name=\"RAD_WARPED_1\"]/choice/text"
 msgstr "Fortfahren..."
 
@@ -1595,6 +1685,7 @@ msgid "data/events.xml.append$//event[@name=\"RAD_WARPED_1\"]/choice/event/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:1937
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_WARPED_1\"]/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -1609,6 +1700,7 @@ msgid "data/events.xml.append$//event[@name=\"DESTROYED_RAD_CRYSTALENEMY2\"]/tex
 msgstr ""
 
 #: src-en/data/events.xml.append:1957
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"DESTROYED_RAD_CRYSTALENEMY2\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1623,6 +1715,7 @@ msgid "data/events.xml.append$//event[@name=\"DEAD_CREW_RAD_CRYSTALENEMY2\"]/tex
 msgstr ""
 
 #: src-en/data/events.xml.append:1970
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"DEAD_CREW_RAD_CRYSTALENEMY2\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1637,10 +1730,12 @@ msgid "data/events.xml.append$//event[@name=\"RAD_WARPED_2\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:1987
+#, fuzzy
 msgid "data/events.xml.append$//event[@name=\"RAD_WARPED_2\"]/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events.xml.append:1991
+#, fuzzy
 msgid "data/events.xml.append$//event[@name=\"RAD_WARPED_2\"]/choice[2]/text"
 msgstr "Nichts tun."
 
@@ -1649,6 +1744,7 @@ msgid "data/events.xml.append$//event[@name=\"RAD_WARPED_2_2\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:2001
+#, fuzzy
 msgid "data/events.xml.append$//event[@name=\"RAD_WARPED_2_2\"]/choice/text"
 msgstr "Fortfahren..."
 
@@ -1657,6 +1753,7 @@ msgid "data/events.xml.append$//event[@name=\"RAD_WARPED_3\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:2017
+#, fuzzy
 msgid "data/events.xml.append$//event[@name=\"RAD_WARPED_3\"]/choice/text"
 msgstr "Fortfahren..."
 
@@ -1705,6 +1802,7 @@ msgid "data/events.xml.append$//event[@name=\"DESTROYED_RAD_SCRAP_LANIUS1\"]/tex
 msgstr ""
 
 #: src-en/data/events.xml.append:2068
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"DESTROYED_RAD_SCRAP_LANIUS1\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1727,6 +1825,7 @@ msgid "data/events.xml.append$//event[@name=\"RAD_SCRAP_2\"]/choice/event/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:2090
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_SCRAP_2\"]/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -1740,6 +1839,7 @@ msgid "data/events.xml.append$//event[@name=\"RAD_SCRAP_3\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:2119
+#, fuzzy
 msgid "data/events.xml.append$//event[@name=\"RAD_SCRAP_3\"]/choice/text"
 msgstr "Fortfahren..."
 
@@ -1748,6 +1848,7 @@ msgid "data/events.xml.append$//event[@name=\"RAD_SCRAP_3\"]/choice/event/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:2126
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_SCRAP_3\"]/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -1757,6 +1858,7 @@ msgid "data/events.xml.append$//event[@name=\"RAD_MINES_1\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:2141
+#, fuzzy
 msgid "data/events.xml.append$//event[@name=\"RAD_MINES_1\"]/choice/text"
 msgstr "Fortfahren..."
 
@@ -1799,6 +1901,7 @@ msgid "data/events.xml.append$//event[@name=\"RAD_MINES_4_HOSTILE\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:2194
+#, fuzzy
 msgid "data/events.xml.append$//event[@name=\"RAD_MINES_4_HOSTILE\"]/choice/text"
 msgstr "Fortfahren..."
 
@@ -1811,6 +1914,7 @@ msgid "data/events.xml.append$//event[@name=\"RAD_MINES_4_FRIENDLY\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:2209
+#, fuzzy
 msgid "data/events.xml.append$//event[@name=\"RAD_MINES_4_FRIENDLY\"]/choice/text"
 msgstr "Fortfahren..."
 
@@ -1824,6 +1928,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events.xml.append:2224
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_B_PIRATE_RIGGER_DESTROYED\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1834,6 +1939,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events.xml.append:2233
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_B_PIRATE_RIGGER_DEADCREW\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1847,6 +1953,7 @@ msgid "data/events.xml.append$//event[@name=\"RAD_MINES_5\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:2257
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_MINES_5\"]/choice[@req=\"rad_mine_4_hostile\""
 " and @lvl=\"1\"]/text"
@@ -1859,12 +1966,14 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events.xml.append:2263
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_MINES_5\"]/choice[@req=\"rad_mine_4_hostile\""
 " and @lvl=\"1\"]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events.xml.append:2269
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_MINES_5\"]/choice[@req=\"rad_mine_4_hostile\""
 " and @lvl=\"0\"]/text"
@@ -1877,6 +1986,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events.xml.append:2276
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_MINES_5\"]/choice[@req=\"rad_mine_4_hostile\""
 " and @lvl=\"0\"]/event/choice/text"
@@ -1895,6 +2005,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events.xml.append:2288
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_MINES_5\"]/choice[@req=\"rad_mine_4_hostile\""
 " and @lvl=\"0\"]/event/choice/event/choice/text"
@@ -1906,6 +2017,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events.xml.append:2301
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_B_PIRATE_MSHIP_DESTROYED\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1915,6 +2027,7 @@ msgid "data/events.xml.append$//event[@name=\"RAD_B_PIRATE_MSHIP_DEADCREW\"]/tex
 msgstr ""
 
 #: src-en/data/events.xml.append:2310
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_B_PIRATE_MSHIP_DEADCREW\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1928,6 +2041,7 @@ msgid "data/events.xml.append$//event[@name=\"RAD_MINES_PEACE_SUCCEED\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:2332
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_MINES_PEACE_SUCCEED\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1942,15 +2056,18 @@ msgid "data/events.xml.append$//event[@name=\"RAD_MINES_PEACE_FAIL\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:2352
+#, fuzzy
 msgid "data/events.xml.append$//event[@name=\"RAD_MINES_PEACE_FAIL\"]/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events.xml.append:2367
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_B_PIRATE_SCIENCE_DESTROYED\"]/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events.xml.append:2376
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_B_PIRATE_SCIENCE_DEADCREW\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1974,6 +2091,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events.xml.append:2404
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_MINES_PEACE_QUEST\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1984,11 +2102,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events.xml.append:2425
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_B_PIRATE_FED_DESTROYED\"]/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events.xml.append:2434
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_B_PIRATE_FED_DEADCREW\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1998,11 +2118,13 @@ msgid "data/events.xml.append$//event[@name=\"RAD_B_PIRATE_FED_DEAD\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:2459
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_H_PIRATE_SCIENCE_DESTROYED\"]/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events.xml.append:2468
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_H_PIRATE_SCIENCE_DEADCREW\"]/choice/text"
 msgstr "Fortfahren..."
@@ -2016,6 +2138,7 @@ msgid "data/events.xml.append$//event[@name=\"RAD_MINES_HOSTILE_QUEST\"]/text"
 msgstr ""
 
 #: src-en/data/events.xml.append:2487
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_MINES_HOSTILE_QUEST\"]/choice/text"
 msgstr "Fortfahren..."
@@ -2026,6 +2149,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events.xml.append:2501
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_H_PIRATE_MSHIP_DESTROYED\"]/choice/text"
 msgstr "Fortfahren..."
@@ -2035,6 +2159,7 @@ msgid "data/events.xml.append$//event[@name=\"RAD_H_PIRATE_MSHIP_DEADCREW\"]/tex
 msgstr ""
 
 #: src-en/data/events.xml.append:2510
+#, fuzzy
 msgid ""
 "data/events.xml.append$//event[@name=\"RAD_H_PIRATE_MSHIP_DEADCREW\"]/choice/text"
 msgstr "Fortfahren..."

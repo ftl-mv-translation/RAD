@@ -4,18 +4,28 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-12-07 16:18+0000\n"
+"Last-Translator: Weblate Admin <arb@hyperq.be>\n"
+"Language-Team: German <https://weblate.hyperq.be/projects/rad/"
+"dataevents_sector_rad_sciencexml/de/>\n"
+"Language: de\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: src-en/data/events_sector_rad_science.xml:28
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"FINISH_BEACON_RAD_SCIENCE\"]/choice[1]/text"
 msgstr "Erkunden."
 
 #: src-en/data/events_sector_rad_science.xml:32
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"FINISH_BEACON_RAD_SCIENCE\"]/choice[2]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_sector_rad_science.xml:36
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"FINISH_BEACON_RAD_SCIENCE\"]/choice[3]/text"
 msgstr "Nichts tun."
@@ -26,6 +36,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:51
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"START_RAD_SCIENCE\"]/choice/text"
 msgstr "Fortfahren..."
@@ -42,6 +53,7 @@ msgid ""
 msgstr "Mache dich zum Kampf bereit."
 
 #: src-en/data/events_sector_rad_science.xml:62
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"GUARD_RAD_SCIENCE\"]/choice[1]/event/text"
 msgstr ""
@@ -49,6 +61,7 @@ msgstr ""
 "kommt."
 
 #: src-en/data/events_sector_rad_science.xml:65
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"GUARD_RAD_SCIENCE\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -64,6 +77,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:78
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"GUARD_RAD_SCIENCE\"]/choice[2]/event/choice/text"
 msgstr "Fortfahren..."
@@ -84,21 +98,25 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:94
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"GUARD_RAD_SCIENCE\"]/choice[@req=\"mind\"]/text"
 msgstr "(Gedankenkontrolle) Überzeuge die Wache, dass sie dich in Ruhe lässt."
 
 #: src-en/data/events_sector_rad_science.xml:98
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"GUARD_RAD_SCIENCE\"]/choice[@req=\"cloaking\"]/text"
 msgstr "(Tarnung) Tarne dich und versuche zu fliehen."
 
 #: src-en/data/events_sector_rad_science.xml:102
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"GUARD_RAD_SCIENCE\"]/choice[@req=\"engines\"]/text"
 msgstr "(Verb. Triebwerke) Versuche der Wache zu entkommen."
 
 #: src-en/data/events_sector_rad_science.xml:106
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"GUARD_RAD_SCIENCE\"]/choice[@req=\"pilot\"]/text"
 msgstr "(Verb. Auto-Pilot) Aktiviere den Auto-Pilot und versuche zu fliehen."
@@ -109,6 +127,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:116
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//eventList[@name=\"GUARD_RAD_SCIENCE_TALK\"]/event[1]/choice/text"
 msgstr "Fortfahren..."
@@ -119,6 +138,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:124
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//eventList[@name=\"GUARD_RAD_SCIENCE_TALK\"]/event[2]/choice/text"
 msgstr "Fortfahren..."
@@ -134,6 +154,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:138
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//eventList[@name=\"GUARD_RAD_SCIENCE_SCIENTIST_TALK\"]/event[1]/choice/text"
 msgstr "Fortfahren..."
@@ -149,11 +170,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:168
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_SCIENCE_FREE_DRONES\"]/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_sector_rad_science.xml:172
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_SCIENCE_FREE_DRONES\"]/choice[2]/text"
 msgstr "Nichts tun."
@@ -179,6 +202,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:185
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_SCIENCE_SCIENTIST\"]/choice/text"
 msgstr "Fortfahren..."
@@ -199,11 +223,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:195
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_SCIENCE_SCIENTIST\"]/choice/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_sector_rad_science.xml:201
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_SCIENCE_SCIENTIST\"]/choice/event/choice[2]/text"
 msgstr "Ablehnen."
@@ -214,11 +240,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:205
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_SCIENCE_SCIENTIST\"]/choice/event/choice[2]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_sector_rad_science.xml:209
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_SCIENCE_SCIENTIST\"]/choice/event/choice[2]/event/choice[2]/text"
 msgstr "Nichts tun."
@@ -229,6 +257,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:236
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"GUARD_RAD_SCIENCE_DESTROY\"]/choice/text"
 msgstr "Fortfahren..."
@@ -239,6 +268,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:245
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"GUARD_RAD_SCIENCE_DEADCREW\"]/choice/text"
 msgstr "Fortfahren..."
@@ -249,22 +279,25 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:255
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"GUARD_RAD_SCIENCE_FOLLOWUP\"]/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_sector_rad_science.xml:259
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"GUARD_RAD_SCIENCE_FOLLOWUP\"]/choice[2]/text"
 msgstr "Nichts tun."
 
 #: src-en/data/events_sector_rad_science.xml:284
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//ship[@name=\"SHIP_RAD_SCIENCE_TRANSPORT\"]/escape/text"
-msgstr ""
-"Es scheint nicht, als ob sie kämpfen wollen. Sie versuchen zu fliehen."
+msgstr "Es scheint nicht, als ob sie kämpfen wollen. Sie versuchen zu fliehen."
 
 #: src-en/data/events_sector_rad_science.xml:302
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"DESTROYED_RAD_SCIENCE\"]/choice[@req=\"rad_civilian\""
 " and @lvl=\"1\"]/text"
@@ -276,18 +309,21 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:308
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_CIVILIAN_TRANSFORM\"]/choice[@req=\"rad_civilian\""
 " and @lvl=\"2\"]/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_sector_rad_science.xml:314
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_CIVILIAN_TRANSFORM\"]/choice[@req=\"rad_civilian\""
 " and @lvl=\"0\"]/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_sector_rad_science.xml:320
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"DESTROYED_RAD_SCIENCE\"]/choice[@req=\"rad_civilian\""
 " and @lvl=\"0\"]/text"
@@ -319,12 +355,14 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:336
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"DEAD_CREW_RAD_SCIENCE\"]/choice[@req=\"rad_civilian\""
 " and @lvl=\"1\"]/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_sector_rad_science.xml:340
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"DEAD_CREW_RAD_SCIENCE\"]/choice[@req=\"rad_civilian\""
 " and @lvl=\"0\"]/text"
@@ -356,6 +394,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:355
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"SURRENDER_RAD_SCIENCE\"]/choice[1]/text"
 msgstr "Akzeptiere ihre Kapitulation."
@@ -366,12 +405,14 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:361
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"SURRENDER_ACCEPT\"]/choice[@req=\"rad_civilian\""
 " and @lvl=\"1\"]/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_sector_rad_science.xml:365
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"SURRENDER_ACCEPT\"]/choice[@req=\"rad_civilian\""
 " and @lvl=\"0\"]/text"
@@ -403,6 +444,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:385
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"TRANSPORT_CAPTURE_RAD_SCIENCE\"]/text"
 msgstr ""
@@ -426,6 +468,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:410
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_SCIENCE_PIRATE_DEADCREW\"]/choice[2]/text"
 msgstr "Das Angebot ablehnen."
@@ -436,16 +479,19 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:429
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"TRANSPORT_RAD_SCIENCE_LOOT\"]/beaconType/unvisitedTooltip"
 msgstr "Ein unbesuchter Ort."
 
 #: src-en/data/events_sector_rad_science.xml:430
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"TRANSPORT_RAD_SCIENCE_LOOT\"]/beaconType/visitedTooltip"
 msgstr "Ort erkundet. Nichts von Interesse übrig."
 
 #: src-en/data/events_sector_rad_science.xml:431
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"TRANSPORT_RAD_SCIENCE_LOOT\"]/beaconType/undiscoveredTooltip"
 msgstr "Ein unbesuchter Ort."
@@ -456,37 +502,44 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:436
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"TRANSPORT_RAD_SCIENCE_LOOT\"]/choice[1]/text"
 msgstr "Verlange, dass sie dir ihre Güter geben."
 
 #: src-en/data/events_sector_rad_science.xml:438
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"TRANSPORT_RAD_SCIENCE_LOOT\"]/choice[1]/event/text"
 msgstr "Du bereitest dich vor, die Cargo mit Gewalt zu sichern."
 
 #: src-en/data/events_sector_rad_science.xml:441
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"TRANSPORT_RAD_SCIENCE_LOOT\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_sector_rad_science.xml:447
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"TRANSPORT_RAD_SCIENCE_LOOT\"]/choice[2]/text"
 msgstr "Weiche dem Schiff aus."
 
 #: src-en/data/events_sector_rad_science.xml:449
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"TRANSPORT_RAD_SCIENCE_LOOT\"]/choice[2]/event/text"
 msgstr ""
 "Sie bleiben außer Reichweite deiner Waffen und springen letztendlich weg."
 
 #: src-en/data/events_sector_rad_science.xml:451
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"TRANSPORT_RAD_SCIENCE_LOOT\"]/choice[2]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_sector_rad_science.xml:455
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"TRANSPORT_RAD_SCIENCE_LOOT\"]/choice[2]/event/choice[2]/text"
 msgstr "Nichts tun."
@@ -502,6 +555,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:478
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_SCIENCE_CHOICE\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -517,11 +571,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:488
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_SCIENCE_CHOICE\"]/choice[2]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_sector_rad_science.xml:492
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_SCIENCE_CHOICE\"]/choice[2]/event/choice[2]/text"
 msgstr "Nichts tun."
@@ -562,6 +618,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:527
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_SCIENCE_DEPOT\"]/choice[4]/text"
 msgstr "Angriff, wir können bestimmt mehr von ihnen bekommen!"
@@ -572,11 +629,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:532
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_SCIENCE_DEPOT\"]/choice[4]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_sector_rad_science.xml:538
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_SCIENCE_DEPOT\"]/choice[5]/text"
 msgstr "Ignoriere das Depot."
@@ -587,11 +646,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:542
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_SCIENCE_DEPOT\"]/choice[5]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_sector_rad_science.xml:546
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_SCIENCE_DEPOT\"]/choice[5]/event/choice[2]/text"
 msgstr "Nichts tun."
@@ -612,6 +673,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:562
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_SCIENCE_PIRATE_CAPTURE\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -637,11 +699,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:579
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_SCIENCE_PIRATE_CAPTURE\"]/choice[3]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_sector_rad_science.xml:583
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_SCIENCE_PIRATE_CAPTURE\"]/choice[3]/event/choice[2]/text"
 msgstr "Nichts tun."
@@ -672,11 +736,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:606
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_SCIENCE_SALESMAN\"]/choice[1]/event/choice/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_sector_rad_science.xml:610
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_SCIENCE_SALESMAN\"]/choice[1]/event/choice/event/choice[2]/text"
 msgstr "Nichts tun."
@@ -692,11 +758,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:623
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_SCIENCE_SALESMAN\"]/choice[2]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_sector_rad_science.xml:627
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_SCIENCE_SALESMAN\"]/choice[2]/event/choice[2]/text"
 msgstr "Nichts tun."
@@ -712,6 +780,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:638
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_SCIENCE_SALESMAN\"]/choice[3]/event/choice/text"
 msgstr "Fortfahren..."
@@ -732,11 +801,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:673
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"DISTRESS_RAD_SCIENCE_REBELBOARD\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_sector_rad_science.xml:679
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"DISTRESS_RAD_SCIENCE_REBELBOARD\"]/choice[2]/text"
 msgstr "Ignoriere das Schiff."
@@ -747,11 +818,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:683
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"DISTRESS_RAD_SCIENCE_REBELBOARD\"]/choice[2]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_sector_rad_science.xml:687
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"DISTRESS_RAD_SCIENCE_REBELBOARD\"]/choice[2]/event/choice[2]/text"
 msgstr "Nichts tun."
@@ -762,6 +835,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:698
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"DISTRESS_RAD_SCIENCE_CHOICE\"]/choice/text"
 msgstr "Fortfahren..."
@@ -772,6 +846,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:702
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"DISTRESS_RAD_SCIENCE_CHOICE\"]/choice/event/choice[1]/text"
 msgstr "Rette die Zivilisten."
@@ -782,6 +857,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:708
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"DISTRESS_RAD_SCIENCE_CHOICE\"]/choice/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -797,11 +873,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:719
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"DISTRESS_RAD_SCIENCE_CHOICE\"]/choice/event/choice[2]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_sector_rad_science.xml:725
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"DISTRESS_RAD_SCIENCE_CHOICE\"]/choice/event/choice[3]/text"
 msgstr "Ignoriere das Schiff."
@@ -812,11 +890,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:729
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"DISTRESS_RAD_SCIENCE_CHOICE\"]/choice/event/choice[3]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_sector_rad_science.xml:733
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"DISTRESS_RAD_SCIENCE_CHOICE\"]/choice/event/choice[3]/event/choice[2]/text"
 msgstr "Nichts tun."
@@ -827,12 +907,14 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:763
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"DESTROYED_RAD_SCIENCE_GHOST\"]/choice[@req=\"unique_rad_scientist_tele\""
 " and not(@lvl)]/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_sector_rad_science.xml:767
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"DESTROYED_RAD_SCIENCE_GHOST\"]/choice[@req=\"unique_rad_scientist_tele\""
 " and @lvl=\"0\"]/text"
@@ -844,12 +926,14 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:776
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"DEAD_CREW_RAD_SCIENCE_GHOST\"]/choice[@req=\"unique_rad_scientist_tele\""
 " and not(@lvl)]/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_sector_rad_science.xml:780
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"DEAD_CREW_RAD_SCIENCE_GHOST\"]/choice[@req=\"unique_rad_scientist_tele\""
 " and @lvl=\"0\"]/text"
@@ -865,6 +949,7 @@ msgid "data/events_sector_rad_science.xml$//event[@name=\"RAD_MAIN_QUEST\"]/text
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:797
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_MAIN_QUEST\"]/choice[1]/text"
 msgstr "Untersuchen."
@@ -880,11 +965,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:805
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_MAIN_QUEST\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_sector_rad_science.xml:811
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_MAIN_QUEST\"]/choice[2]/text"
 msgstr "Ignoriere das Wrack."
@@ -895,11 +982,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:815
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_MAIN_QUEST\"]/choice[2]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_sector_rad_science.xml:819
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_MAIN_QUEST\"]/choice[2]/event/choice[2]/text"
 msgstr "Nichts tun."
@@ -920,6 +1009,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:855
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_MAIN_QUEST_FACILITY\"]/choice/text"
 msgstr "Fortfahren..."
@@ -930,6 +1020,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:862
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_MAIN_QUEST_FACILITY\"]/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -950,6 +1041,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:902
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_SCIENCE_QUEST_FIGHT_2_2\"]/choice/text"
 msgstr "Fortfahren..."
@@ -960,6 +1052,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:912
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_SCIENCE_QUEST_SECOND\"]/choice/text"
 msgstr "Fortfahren..."
@@ -970,6 +1063,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:944
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"ENCOUNTER_RAD_SCIENCE_MISTAKE\"]/choice/text"
 msgstr "Fortfahren..."
@@ -995,6 +1089,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:958
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"ENCOUNTER_RAD_SCIENCE_STATION_MISTAKE\"]/choice[1]/text"
 msgstr "Weigere die zu zahlen."
@@ -1005,6 +1100,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:963
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"ENCOUNTER_RAD_SCIENCE_STATION_MISTAKE\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1020,6 +1116,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:983
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"ENCOUNTER_PIRATE_RAD_SCIENCE\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1045,6 +1142,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:998
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"ENCOUNTER_PIRATE_RAD_SCIENCE_ONLY\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1065,6 +1163,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:1012
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"ENCOUNTER_REBEL_RAD_SCIENCE\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1100,6 +1199,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:1048
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"ENCOUNTER_RAD_SCIENCE_ELITE\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1119,6 +1219,7 @@ msgid "data/events_sector_rad_science.xml$//event[@name=\"RAD_MAIN_LAB\"]/text"
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:1112
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_MAIN_LAB\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1129,11 +1230,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:1116
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_MAIN_LAB\"]/choice/event/choice[1]/text"
 msgstr "An Bord der Station gehen."
 
 #: src-en/data/events_sector_rad_science.xml:1120
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_MAIN_LAB\"]/choice/event/choice[2]/text"
 msgstr "Gehe wieder."
@@ -1143,11 +1246,13 @@ msgid "data/events_sector_rad_science.xml$//event[@name=\"RAD_MAIN_LEAVE\"]/text
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:1130
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_MAIN_LEAVE\"]/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_sector_rad_science.xml:1134
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_MAIN_LEAVE\"]/choice[2]/text"
 msgstr "Nichts tun."
@@ -1177,6 +1282,7 @@ msgid "data/events_sector_rad_science.xml$//event[@name=\"RAD_MAIN_1\"]/text"
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:1203
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_MAIN_1\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1204,6 +1310,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:1243
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_MAIN_2_SHIP_2\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1223,6 +1330,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:1271
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_MAIN_3_SHIP_2\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1316,6 +1424,7 @@ msgid "data/events_sector_rad_science.xml$//event[@name=\"RAD_MAIN_4\"]/text"
 msgstr ""
 
 #: src-en/data/events_sector_rad_science.xml:1360
+#, fuzzy
 msgid ""
 "data/events_sector_rad_science.xml$//event[@name=\"RAD_MAIN_4\"]/choice/text"
 msgstr "Fortfahren..."

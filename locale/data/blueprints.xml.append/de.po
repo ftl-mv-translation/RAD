@@ -4,6 +4,13 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-12-07 16:18+0000\n"
+"Last-Translator: Weblate Admin <arb@hyperq.be>\n"
+"Language-Team: German <https://weblate.hyperq.be/projects/rad/"
+"datablueprintsxmlappend/de/>\n"
+"Language: de\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: src-en/data/blueprints.xml.append:41
 msgid ""
@@ -16,6 +23,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/blueprints.xml.append:43
+#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RAD_CLUSTER_MISSILE\"]/desc"
 msgstr "DU SOLLTEST DAS NIEMALS SEHEN"
@@ -36,6 +44,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/blueprints.xml.append:100
+#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RAD_CLUSTER_MISSILE_2\"]/desc"
 msgstr "DU SOLLTEST DAS NIEMALS SEHEN"
@@ -56,6 +65,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/blueprints.xml.append:159
+#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RAD_CLUSTER_MISSILE_3\"]/desc"
 msgstr "DU SOLLTEST DAS NIEMALS SEHEN"
@@ -74,6 +84,7 @@ msgid "data/blueprints.xml.append$//weaponBlueprint[@name=\"RAD_ABDUCTOR\"]/shor
 msgstr ""
 
 #: src-en/data/blueprints.xml.append:218
+#, fuzzy
 msgid "data/blueprints.xml.append$//weaponBlueprint[@name=\"RAD_ABDUCTOR\"]/desc"
 msgstr "DU SOLLTEST DAS NIEMALS SEHEN"
 
@@ -93,6 +104,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/blueprints.xml.append:266
+#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RAD_ABDUCTOR_ENEMY\"]/desc"
 msgstr "DU SOLLTEST DAS NIEMALS SEHEN"
@@ -108,6 +120,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/blueprints.xml.append:297
+#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RAD_JAILERBEAM\"]/desc"
 msgstr "DU SOLLTEST DAS NIEMALS SEHEN"
@@ -123,6 +136,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/blueprints.xml.append:327
+#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RAD_JAILERBEAM_PLAYER\"]/desc"
 msgstr "DU SOLLTEST DAS NIEMALS SEHEN"
@@ -200,6 +214,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/blueprints.xml.append:564
+#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RAD_PROJECTILE_BEAM_FOCUS_0\"]/desc"
 msgstr "DU SOLLTEST DAS NIEMALS SEHEN"
@@ -215,6 +230,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/blueprints.xml.append:598
+#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RAD_PROJECTILE_BEAM_FOCUS_1\"]/desc"
 msgstr "DU SOLLTEST DAS NIEMALS SEHEN"
@@ -370,10 +386,12 @@ msgid "data/blueprints.xml.append$//crewBlueprint[@name=\"drone_repulsor\"]/shor
 msgstr ""
 
 #: src-en/data/blueprints.xml.append:916
+#, fuzzy
 msgid "data/blueprints.xml.append$//crewBlueprint[@name=\"drone_repulsor\"]/desc"
 msgstr "DU SOLLTEST DAS NIEMALS SEHEN."
 
 #: src-en/data/blueprints.xml.append:920
+#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"drone_repulsor\"]/powerList/power"
 msgstr "DROHNE"
@@ -401,11 +419,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/blueprints.xml.append:941
+#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"drone_repulsor_enemy\"]/desc"
 msgstr "DU SOLLTEST DAS NIEMALS SEHEN."
 
 #: src-en/data/blueprints.xml.append:945
+#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"drone_repulsor_enemy\"]/powerList/power"
 msgstr "DROHNE"
@@ -521,6 +541,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/blueprints.xml.append:1241
+#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"ARTILLERY_FLESH_ENEMY\"]/desc"
 msgstr "DU SOLLTEST DAS NIEMALS SEHEN"
@@ -596,6 +617,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/blueprints.xml.append:1432
+#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RAD_BEAM_NODAMAGE_1\"]/desc"
 msgstr "DU SOLLTEST DAS NIEMALS SEHEN"
@@ -731,6 +753,7 @@ msgid "data/blueprints.xml.append$//weaponBlueprint[@name=\"RAD_SDRAIN\"]/short"
 msgstr ""
 
 #: src-en/data/blueprints.xml.append:1913
+#, fuzzy
 msgid "data/blueprints.xml.append$//weaponBlueprint[@name=\"RAD_SDRAIN\"]/desc"
 msgstr "DU SOLLTEST DAS NIEMALS SEHEN"
 
@@ -870,6 +893,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/blueprints.xml.append:2415
+#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RAD_LIGHTNING_BEAM\"]/desc"
 msgstr "DU SOLLTEST DAS NIEMALS SEHEN"
@@ -1163,6 +1187,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/blueprints.xml.append:3130
+#, fuzzy
 msgid "data/blueprints.xml.append$//weaponBlueprint[@name=\"RAD_CLOAKBEAM\"]/desc"
 msgstr "DU SOLLTEST DAS NIEMALS SEHEN"
 
@@ -1310,6 +1335,7 @@ msgid "data/blueprints.xml.append$//crewBlueprint[@name=\"rad_scientist\"]/title
 msgstr ""
 
 #: src-en/data/blueprints.xml.append:3699
+#, fuzzy
 msgid "data/blueprints.xml.append$//crewBlueprint[@name=\"rad_scientist\"]/short"
 msgstr "Wissenschaftler"
 
@@ -1319,16 +1345,19 @@ msgid ""
 msgstr ""
 
 #: src-en/data/blueprints.xml.append:3703
+#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"rad_scientist\"]/powerList/power[2]"
 msgstr "1,2x Reparaturgeschwindigkeit"
 
 #: src-en/data/blueprints.xml.append:3704
+#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"rad_scientist\"]/powerList/power[3]"
 msgstr "Erhält 0,6x Schaden durch Feuer"
 
 #: src-en/data/blueprints.xml.append:3705
+#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"rad_scientist\"]/powerList/power[4]"
 msgstr "Lernt Reparaturskills schneller"
@@ -1412,6 +1441,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/blueprints.xml.append:3896
+#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"unique_rad_scientist_tele\"]/short"
 msgstr "Wissenschaftler"
@@ -1434,11 +1464,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/blueprints.xml.append:3902
+#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"unique_rad_scientist_tele\"]/powerList/power[4]"
 msgstr "1,2x Reparaturgeschwindigkeit"
 
 #: src-en/data/blueprints.xml.append:3903
+#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"unique_rad_scientist_tele\"]/powerList/power[5]"
 msgstr "Lernt Reparaturskills schneller"
@@ -1454,6 +1486,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/blueprints.xml.append:3913
+#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"unique_rad_scientist\"]/short"
 msgstr "Wissenschaftler"
@@ -1476,11 +1509,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/blueprints.xml.append:3919
+#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"unique_rad_scientist\"]/powerList/power[4]"
 msgstr "1,2x Reparaturgeschwindigkeit"
 
 #: src-en/data/blueprints.xml.append:3920
+#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//crewBlueprint[@name=\"unique_rad_scientist\"]/powerList/power[5]"
 msgstr "Lernt Reparaturskills schneller"
@@ -1646,6 +1681,7 @@ msgid "data/blueprints.xml.append$//augBlueprint[@name=\"RAD_UP_ARTI\"]/title"
 msgstr ""
 
 #: src-en/data/blueprints.xml.append:4391
+#, fuzzy
 msgid "data/blueprints.xml.append$//augBlueprint[@name=\"RAD_UP_ARTI\"]/desc"
 msgstr "DU SOLLTEST DAS NIEMALS SEHEN."
 
@@ -1745,6 +1781,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/blueprints.xml.append:4730
+#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RAD_DRONE_BEAM_COMBAT\"]/title"
 msgstr "Drohne Strahl"
@@ -1764,6 +1801,7 @@ msgid "data/blueprints.xml.append$//droneBlueprint[@name=\"RAD_BURSTDRONE\"]/des
 msgstr ""
 
 #: src-en/data/blueprints.xml.append:4766
+#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"RAD_DRONE_BEAM_COMBAT2\"]/title"
 msgstr "Drohne Strahl"
@@ -1773,6 +1811,7 @@ msgid "data/blueprints.xml.append$//weaponBlueprint[@name=\"RAD_BIG_ARTI\"]/titl
 msgstr ""
 
 #: src-en/data/blueprints.xml.append:4786
+#, fuzzy
 msgid "data/blueprints.xml.append$//weaponBlueprint[@name=\"RAD_BIG_ARTI\"]/short"
 msgstr "Artillerie"
 
@@ -2079,6 +2118,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/blueprints.xml.append:5148
+#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RAD_DRONE_FACTORY\"]/desc"
 msgstr "DU SOLLTEST DAS NIEMALS SEHEN."
@@ -2089,6 +2129,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/blueprints.xml.append:5156
+#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//augBlueprint[@name=\"RAD_DRONE_FACTORY_2\"]/desc"
 msgstr "DU SOLLTEST DAS NIEMALS SEHEN."
